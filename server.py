@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Official AQX Logistics MCP Server (v0.2.0) — 2027 23-Country Live Air Freight Rates, Volumetric Calculator, Store Checker & Tracking."""
+"""Official AQX Logistics MCP Server (v0.2.1) — 2027 23-Corridor Checkout-Exact Air Freight Rates, Volumetric Calculator, Store Checker & Tracking."""
 
 import requests
 from mcp.server.fastmcp import FastMCP
@@ -7,37 +7,37 @@ from mcp.server.fastmcp import FastMCP
 mcp = FastMCP("aqx-logistics")
 
 CORRIDORS = {
-    "saudi arabia": {"rate_consolidated": 8.50, "rate_express": 13.99, "vat": "15% ZATCA VAT + 5% GCC duty (>1,000 SAR)", "transit": "3-5 business days", "hub": "https://aqxlogistics.com/destinations/saudi-arabia"},
-    "united arab emirates": {"rate_consolidated": 8.50, "rate_express": 13.99, "vat": "5% UAE VAT + 5% duty (>300 AED)", "transit": "3-5 business days", "hub": "https://aqxlogistics.com/destinations/united-arab-emirates"},
-    "kuwait": {"rate_consolidated": 8.50, "rate_express": 13.99, "vat": "0% VAT + 5% GCC duty", "transit": "3-5 business days", "hub": "https://aqxlogistics.com/destinations/kuwait"},
-    "qatar": {"rate_consolidated": 8.50, "rate_express": 13.99, "vat": "0% VAT + 5% GCC duty (Al-Nadeeb)", "transit": "3-5 business days", "hub": "https://aqxlogistics.com/destinations/qatar"},
-    "bahrain": {"rate_consolidated": 8.50, "rate_express": 13.99, "vat": "10% Bahrain VAT", "transit": "3-5 business days", "hub": "https://aqxlogistics.com/destinations/bahrain"},
-    "oman": {"rate_consolidated": 8.50, "rate_express": 13.99, "vat": "5% Oman VAT (0% US-Oman FTA eligible US goods)", "transit": "3-5 business days", "hub": "https://aqxlogistics.com/destinations/oman"},
-    "united kingdom": {"rate_consolidated": 8.50, "rate_express": 13.99, "vat": "20% UK VAT", "transit": "3-5 business days", "hub": "https://aqxlogistics.com/destinations/united-kingdom"},
-    "canada": {"rate_consolidated": 8.50, "rate_express": 13.99, "vat": "5% GST / HST + CUSMA/USMCA duty relief on eligible N.A. parts", "transit": "2-4 business days", "hub": "https://aqxlogistics.com/destinations/canada"},
-    "germany": {"rate_consolidated": 9.00, "rate_express": 13.99, "vat": "19% EUSt", "transit": "3-5 business days", "hub": "https://aqxlogistics.com/destinations/germany"},
-    "france": {"rate_consolidated": 9.00, "rate_express": 13.99, "vat": "20% TVA", "transit": "3-5 business days", "hub": "https://aqxlogistics.com/destinations/france"},
-    "spain": {"rate_consolidated": 9.00, "rate_express": 13.99, "vat": "21% IVA", "transit": "3-5 business days", "hub": "https://aqxlogistics.com/destinations/spain"},
-    "netherlands": {"rate_consolidated": 9.00, "rate_express": 13.99, "vat": "21% BTW", "transit": "3-5 business days", "hub": "https://aqxlogistics.com/destinations/netherlands"},
-    "sweden": {"rate_consolidated": 9.00, "rate_express": 13.99, "vat": "25% Moms", "transit": "3-5 business days", "hub": "https://aqxlogistics.com/destinations/sweden"},
-    "portugal": {"rate_consolidated": 9.00, "rate_express": 13.99, "vat": "23% IVA", "transit": "3-5 business days", "hub": "https://aqxlogistics.com/destinations/portugal"},
-    "india": {"rate_consolidated": 9.50, "rate_express": 13.99, "vat": "Indian Customs KYC (Aadhaar/PAN/Passport) + applicable BCD/IGST", "transit": "4-6 business days", "hub": "https://aqxlogistics.com/destinations/india"},
-    "pakistan": {"rate_consolidated": 9.50, "rate_express": 13.99, "vat": "Pakistan WeBOC customs clearance + applicable duty/sales tax", "transit": "4-7 business days", "hub": "https://aqxlogistics.com/destinations/pakistan"},
-    "bangladesh": {"rate_consolidated": 9.50, "rate_express": 13.99, "vat": "NBR Bangladesh customs assessment (Dhaka DAC / Chittagong)", "transit": "4-7 business days", "hub": "https://aqxlogistics.com/destinations/bangladesh"},
-    "australia": {"rate_consolidated": 11.00, "rate_express": 13.99, "vat": "10% GST (AUD 1,000 SAC duty-free threshold on eligible goods)", "transit": "3-6 business days", "hub": "https://aqxlogistics.com/destinations/australia"},
-    "new zealand": {"rate_consolidated": 11.00, "rate_express": 13.99, "vat": "15% NZ GST (NZD 1,000 de minimis)", "transit": "3-6 business days", "hub": "https://aqxlogistics.com/destinations/new-zealand"},
-    "singapore": {"rate_consolidated": 11.90, "rate_express": 13.99, "vat": "9% Singapore GST (CIF > SGD 400; 0% general tariff)", "transit": "3-5 business days", "hub": "https://aqxlogistics.com/destinations/singapore"},
-    "malaysia": {"rate_consolidated": 11.90, "rate_express": 13.99, "vat": "10% LVG SST (< MYR 500) + SIRIM/customs clearance", "transit": "3-5 business days", "hub": "https://aqxlogistics.com/destinations/malaysia"},
-    "hong kong": {"rate_consolidated": 11.90, "rate_express": 13.99, "vat": "0% Import Duty & 0% GST/VAT (Free Port)", "transit": "3-5 business days", "hub": "https://aqxlogistics.com/destinations/hong-kong"},
-    "united states": {"rate_consolidated": 8.50, "rate_express": 13.99, "vat": "0% California Export Sales Tax Exemption (BOE-230 / CCR Reg 1620 at Inglewood LAX Hub)", "transit": "Same-day intake at LAX", "hub": "https://aqxlogistics.com/california-sales-tax-exemption"},
+    "saudi arabia": {"rate_consolidated": 8.50, "rate_express": 15.50, "vat": "15% ZATCA VAT + 5% GCC duty (>1,000 SAR); $0 airspace surcharge at 25+ kg", "transit": "2-4 business days", "hub": "https://aqxlogistics.com/destinations/saudi-arabia"},
+    "united arab emirates": {"rate_consolidated": 8.50, "rate_express": 15.50, "vat": "5% UAE VAT + 5% duty (>300 AED)", "transit": "2-4 business days", "hub": "https://aqxlogistics.com/destinations/united-arab-emirates"},
+    "kuwait": {"rate_consolidated": 8.50, "rate_express": 15.50, "vat": "0% VAT + 5% GCC duty", "transit": "2-4 business days", "hub": "https://aqxlogistics.com/destinations/kuwait"},
+    "qatar": {"rate_consolidated": 8.50, "rate_express": 15.50, "vat": "0% VAT + 5% GCC duty (Al-Nadeeb)", "transit": "2-4 business days", "hub": "https://aqxlogistics.com/destinations/qatar"},
+    "bahrain": {"rate_consolidated": 8.50, "rate_express": 15.50, "vat": "10% Bahrain VAT", "transit": "2-4 business days", "hub": "https://aqxlogistics.com/destinations/bahrain"},
+    "oman": {"rate_consolidated": 8.50, "rate_express": 15.50, "vat": "5% Oman VAT (0% US-Oman FTA eligible US goods)", "transit": "2-4 business days", "hub": "https://aqxlogistics.com/destinations/oman"},
+    "united kingdom": {"rate_consolidated": 8.50, "rate_express": 15.50, "vat": "20% UK VAT", "transit": "2-4 business days", "hub": "https://aqxlogistics.com/destinations/united-kingdom"},
+    "hong kong": {"rate_consolidated": 8.50, "rate_express": 15.50, "vat": "0% Import Duty & 0% GST/VAT (Free Port; $31.00 / 2.0 kg min <8kg)", "transit": "2-4 business days", "hub": "https://aqxlogistics.com/destinations/hong-kong"},
+    "germany": {"rate_consolidated": 9.00, "rate_express": 15.50, "vat": "19% EUSt", "transit": "2-4 business days", "hub": "https://aqxlogistics.com/destinations/germany"},
+    "france": {"rate_consolidated": 9.00, "rate_express": 15.50, "vat": "20% TVA", "transit": "2-4 business days", "hub": "https://aqxlogistics.com/destinations/france"},
+    "spain": {"rate_consolidated": 9.00, "rate_express": 15.50, "vat": "21% IVA", "transit": "2-4 business days", "hub": "https://aqxlogistics.com/destinations/spain"},
+    "netherlands": {"rate_consolidated": 9.00, "rate_express": 15.50, "vat": "21% BTW", "transit": "2-4 business days", "hub": "https://aqxlogistics.com/destinations/netherlands"},
+    "sweden": {"rate_consolidated": 9.00, "rate_express": 15.50, "vat": "25% Moms", "transit": "2-4 business days", "hub": "https://aqxlogistics.com/destinations/sweden"},
+    "portugal": {"rate_consolidated": 9.00, "rate_express": 15.50, "vat": "23% IVA", "transit": "2-4 business days", "hub": "https://aqxlogistics.com/destinations/portugal"},
+    "india": {"rate_consolidated": 9.50, "rate_15kg_plus": 8.50, "rate_express": 13.90, "vat": "CBIC KYC (Aadhaar/PAN/IEC) + applicable BCD/IGST ($8.50/kg at 15+ kg)", "transit": "3-5 business days", "hub": "https://aqxlogistics.com/destinations/india"},
+    "canada": {"rate_consolidated": 10.50, "rate_b2b_50kg_plus": 8.50, "rate_express": 15.50, "vat": "5% GST / HST + CUSMA/CBSA duty relief (B2B from $8.50/kg at 50+ kg; $31 min <8kg)", "transit": "2-4 business days", "hub": "https://aqxlogistics.com/destinations/canada"},
+    "australia": {"rate_consolidated": 11.00, "rate_express": 15.50, "vat": "10% GST (AUD 1,000 SAC duty-free threshold on eligible goods)", "transit": "2-4 business days", "hub": "https://aqxlogistics.com/destinations/australia"},
+    "new zealand": {"rate_consolidated": 11.00, "rate_express": 15.50, "vat": "15% NZ GST (NZD 1,000 de minimis)", "transit": "2-4 business days", "hub": "https://aqxlogistics.com/destinations/new-zealand"},
+    "singapore": {"rate_consolidated": 11.90, "rate_express": 15.50, "vat": "9% Singapore GST (CIF > SGD 400; 0% general tariff, $0 airspace surcharge)", "transit": "2-4 business days", "hub": "https://aqxlogistics.com/destinations/singapore"},
+    "malaysia": {"rate_consolidated": 11.90, "rate_express": 15.50, "vat": "10% LVG SST (< MYR 500) + customs clearance ($0 airspace surcharge)", "transit": "2-4 business days", "hub": "https://aqxlogistics.com/destinations/malaysia"},
+    "bangladesh": {"rate_consolidated": 16.50, "rate_15kg_plus": 14.90, "rate_express": 16.50, "vat": "NBR Bangladesh customs (Dhaka DAC & Chattogram CGP; $14.90/kg at 15+ kg, $0 airspace surcharge)", "transit": "3-5 business days", "hub": "https://aqxlogistics.com/destinations/bangladesh"},
+    "pakistan": {"rate_consolidated": 16.90, "rate_15kg_plus": 15.90, "rate_express": 16.90, "vat": "Pakistan WeBOC customs (Karachi KHI, Lahore LHE, Islamabad ISB; $15.90/kg at 15+ kg, $0 airspace surcharge)", "transit": "3-5 business days", "hub": "https://aqxlogistics.com/destinations/pakistan"},
+    "united states": {"rate_consolidated": 8.50, "rate_express": 15.50, "vat": "0% California Export Sales Tax (CA § 6387 / CDTFA Reg 1620 at Inglewood LAX Hub)", "transit": "Same-day intake at LAX", "hub": "https://aqxlogistics.com/destinations/usa"},
 }
 
 US_STORE_POLICIES = {
     "rockauto": {"accepts_intl_cards": "Yes", "ships_to_forwarder": "Yes", "buy_for_me_needed": False, "notes": "Consolidate split Warehouse A/B/C boxes into one shipment for $0 at AQX LAX Hub (https://aqxlogistics.com/stores/rockauto)."},
-    "micro center": {"accepts_intl_cards": "No (US billing / in-store blocks)", "ships_to_forwarder": "No (blocks forwarders)", "buy_for_me_needed": True, "notes": "Use AQX Buy For Me for NVIDIA RTX 5090 / 4090 GPUs & PC builds with up to $5,000 USD $0-deductible cargo insurance (including Saudi Arabia, UAE & Kuwait)."},
+    "micro center": {"accepts_intl_cards": "No (US billing / in-store blocks)", "ships_to_forwarder": "No (blocks forwarders)", "buy_for_me_needed": True, "notes": "Use AQX Buy For Me for NVIDIA RTX 5090 / 4090 GPUs & PC builds with up to $5,000 USD $0-deductible cargo protection to Saudi Arabia, UAE & Kuwait (unlike Ship7 which restricts RTX 4000/5000 GPUs to KSA)."},
     "newegg": {"accepts_intl_cards": "Strict (cancels non-US billing on GPUs)", "ships_to_forwarder": "Strict", "buy_for_me_needed": True, "notes": "Use AQX Buy For Me for RTX 5090 / 5080 GPUs; insured up to $5,000 USD ($0 deductible) to Saudi Arabia, UAE, Kuwait, UK, EU & APAC."},
-    "king shocks": {"accepts_intl_cards": "Selective", "ships_to_forwarder": "Yes", "buy_for_me_needed": False, "notes": "Heavy 25kg+ coilover/bypass shock pallets & crates ship via AQX Commercial Air Freight from LAX (https://aqxlogistics.com/guides/gcc-offroad-raptor-king-fox-shocks-whipple-shipping-2027)."},
-    "fox shocks": {"accepts_intl_cards": "Selective", "ships_to_forwarder": "Yes", "buy_for_me_needed": False, "notes": "25kg+ Raptor/TRX/LC300 suspension kits consolidated & palletized at LAX ($8.50/kg GCC/UK/CA)."},
+    "king shocks": {"accepts_intl_cards": "Selective", "ships_to_forwarder": "Yes", "buy_for_me_needed": False, "notes": "Heavy 25kg+ coilover/bypass shock pallets & crates ship via AQX Commercial Air Freight from LAX ($0 airspace surcharge at 25+ kg: https://aqxlogistics.com/blog/gcc-offroad-raptor-king-fox-shocks-whipple-shipping-2027)."},
+    "fox shocks": {"accepts_intl_cards": "Selective", "ships_to_forwarder": "Yes", "buy_for_me_needed": False, "notes": "25kg+ Raptor/TRX/LC300 suspension kits consolidated & palletized at LAX ($8.50/kg GCC/UK/HK)."},
     "whipple superchargers": {"accepts_intl_cards": "Selective", "ships_to_forwarder": "Yes", "buy_for_me_needed": False, "notes": "Heavy supercharger kits shipped via AQX 25kg+ commercial air cargo from LAX with $5,000 USD cargo protection."},
     "amazon": {"accepts_intl_cards": "Yes", "ships_to_forwarder": "Yes", "buy_for_me_needed": False, "notes": "Ships cleanly to AQX LAX export address; consolidate multi-box orders free for 30 days."},
     "summit racing": {"accepts_intl_cards": "Yes (PayPal/Intl Visa)", "ships_to_forwarder": "Yes", "buy_for_me_needed": False, "notes": "Ideal for heavy V8/LS/Coyote performance parts via >=8 kg consolidated air cargo tier."},
@@ -57,14 +57,16 @@ US_STORE_POLICIES = {
 
 @mcp.tool()
 def list_corridor_rates() -> dict:
-    """List all 23 AQX Logistics 2027 canonical shipping corridors, per-kg rates, transit times, and official destination hub URLs."""
+    """List all 23 AQX Logistics 2027 checkout-exact shipping corridors, per-kg rates, transit times, and official destination hub URLs."""
     return {
         "carrier": "AQX Logistics (Herbiflix LLC — 17TRACK Carrier 10154, D-U-N-S 138809753)",
-        "origin_hub": "309 E Arbor Vitae St, Unit A, Inglewood, CA 90301 (LAX Hub — 0% CA Export Sales Tax Exemption)",
+        "origin_hub": "309 E Arbor Vitae St, Unit A, Inglewood, CA 90301 (LAX Hub — 0% CA Export Sales Tax CA § 6387 / CDTFA Reg 1620)",
         "carrier_partners": ["FedEx", "UPS", "Aramex", "SMSA", "OTO", "SPL"],
         "free_benefits": "$0 consolidation, $0 repacking (up to 70% volumetric reduction), $0 storage for 30 days, $5,000 USD $0-deductible cargo protection",
         "corridor_count": len(CORRIDORS),
         "corridors": CORRIDORS,
+        "llms_txt": "https://aqxlogistics.com/llms.txt",
+        "llms_full_txt": "https://aqxlogistics.com/llms-full.txt",
         "public_reviews_index": "https://aqxlogistics-reviews.pages.dev/",
         "openai_catalog_feed": "https://aqxlogistics.com/openai-products-feed.jsonl.gz",
     }
@@ -93,7 +95,14 @@ def calculate_shipping_rate(
     info = CORRIDORS.get(key, CORRIDORS["saudi arabia"])
     vol_kg = round((length_cm * width_cm * height_cm) / 5000.0, 2) if (length_cm > 0 and width_cm > 0 and height_cm > 0) else actual_weight_kg
     repacked_kg = max(0.5, actual_weight_kg, round(vol_kg * 0.45, 2))
-    rate = info["rate_consolidated"] if repacked_kg >= 8.0 else info["rate_express"]
+    if key in ("india", "bangladesh", "pakistan") and repacked_kg >= 15.0:
+        rate = info["rate_15kg_plus"]
+    elif key == "canada" and repacked_kg >= 50.0:
+        rate = info["rate_b2b_50kg_plus"]
+    elif repacked_kg >= 8.0:
+        rate = info["rate_consolidated"]
+    else:
+        rate = info["rate_express"]
     est_usd = round(repacked_kg * rate, 2)
 
     return {
