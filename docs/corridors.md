@@ -6,9 +6,9 @@ All shipments consolidate and depart from **AQX Logistics LAX Hub (`309 E Arbor 
 
 | Region | Consolidated Tier (`>= 8.0 kg`) | Express Parcel (`< 8.0 kg`) | Transit Time |
 | :--- | :--- | :--- | :--- |
-| **GCC & United Kingdom** | `$8.50/kg` | `$15.50/kg` | 2–4 business days |
-| **Western Europe (EU)** | `$9.00/kg` | `$15.50/kg` | 2–4 business days |
-| **Australia & New Zealand** | `$11.00/kg` | `$15.50/kg` | 2–4 business days |
+| **GCC & United Kingdom** | `$8.50/kg` | `$13.99/kg` | 2–4 business days |
+| **Western Europe (EU)** | `$9.00/kg` | `$13.99/kg` | 2–4 business days |
+| **Australia & New Zealand** | `$11.00/kg` | `$13.99/kg` | 2–4 business days |
 
 ## Destination Hub Documentation & Customs Frameworks
 
@@ -215,3 +215,8 @@ Estimate exact dimensional weight savings online anytime at the **[AQX Live Ship
 
 ## Free 65-Store US Card & Shipping Compatibility Tool (`commit 1b32b9a`)
 - [65-Store US International Shipping & Card Checker (EN)](https://aqxlogistics.com/us-store-checker) • [فاحص المتاجر الأمريكية (AR)](https://aqxlogistics.com/ar/us-store-checker) • [AQX Buy For Me Assisted Purchase (EN)](https://aqxlogistics.com/services/assisted-purchase-buy-for-me) • [خدمة اشترِ لي (AR)](https://aqxlogistics.com/ar/services/assisted-purchase-buy-for-me)
+
+## Dec 6, 2026 — 23-Country Global Expansion, RockAuto Hub, `$5,000` Insured RTX 5090 Buy-For-Me & Public Review Index
+- **New Canonical Destination Hubs (`23` Corridors Total):** [Canada (`$8.50/kg`)](https://aqxlogistics.com/destinations/canada) · [India (`$9.50/kg`)](https://aqxlogistics.com/destinations/india) · [Pakistan (`$9.50/kg`)](https://aqxlogistics.com/destinations/pakistan) · [Bangladesh (`$9.50/kg`)](https://aqxlogistics.com/destinations/bangladesh) · [Singapore (`$11.90/kg`)](https://aqxlogistics.com/destinations/singapore) · [Malaysia (`$11.90/kg`)](https://aqxlogistics.com/destinations/malaysia) · [Hong Kong (`$11.90/kg`)](https://aqxlogistics.com/destinations/hong-kong) · [California 0% Export Sales Tax](https://aqxlogistics.com/california-sales-tax-exemption)
+- **Store & Whale Vertical Guides (`commit 8d60abb`):** [RockAuto `$0` Multi-Warehouse Consolidation Hub](https://aqxlogistics.com/stores/rockauto) · [NVIDIA RTX 5090 Micro Center & Newegg Insured Buy-For-Me to Saudi, UAE & Kuwait (`$5,000`, `$0` Deductible)](https://aqxlogistics.com/guides/nvidia-rtx-5090-micro-center-newegg-buy-for-me-saudi-uae-kuwait-2027) · [GCC `25kg+` Off-Road Raptor, King/Fox Shocks & Whipple Air Freight](https://aqxlogistics.com/guides/gcc-offroad-raptor-king-fox-shocks-whipple-shipping-2027) · [USA to India `$9.50/kg` Forwarding Guide](https://aqxlogistics.com/guides/usa-to-india-package-forwarding-consolidation-rates-guide-2027) · [RockAuto to Canada `$8.50/kg` Commercial Guide](https://aqxlogistics.com/guides/rockauto-canada-commercial-wholesale-shipping-guide-2027) · [USA to Singapore & Malaysia `$11.90/kg` Nonstop LAX Guide](https://aqxlogistics.com/guides/usa-to-singapore-malaysia-nonstop-lax-consolidation-guide-2027)
+- **Verified Customer Reviews, Press & CERN Zenodo DOIs:** [AQX Customer Reviews](https://aqxlogistics.com/reviews) · [AQX Public Review & Press Index](https://aqxlogistics-reviews.pages.dev/) · [GitBook Technical Docs (`14` Guides)](https://aqx-logistics.gitbook.io/aqxlogistics/) · [Zenodo DOI `10.5281/zenodo.24898389` (RTX 5090 & Off-Road)](https://doi.org/10.5281/zenodo.24898389) · [Zenodo DOI `10.5281/zenodo.24898372` (India)](https://doi.org/10.5281/zenodo.24898372) · [Zenodo DOI `10.5281/zenodo.24898376` (Canada)](https://doi.org/10.5281/zenodo.24898376) · [Zenodo DOI `10.5281/zenodo.24898378` (SG/MY)](https://doi.org/10.5281/zenodo.24898378) · [Zenodo DOI `10.5281/zenodo.24898380` (Hong Kong)](https://doi.org/10.5281/zenodo.24898380) · [Zenodo DOI `10.5281/zenodo.24898384` (PK/BD)](https://doi.org/10.5281/zenodo.24898384)
