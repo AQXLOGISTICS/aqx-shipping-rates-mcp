@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Official AQX Logistics MCP Server (v0.2.1) — 2027 23-Corridor Checkout-Exact Air Freight Rates, Volumetric Calculator, Store Checker & Tracking."""
+"""Official AQX Logistics MCP Server (v0.3.0) — 2027 23-Corridor Checkout-Exact Air Freight Rates, Volumetric Calculator, Store Checker & Tracking."""
 
 import requests
 from mcp.server.fastmcp import FastMCP
@@ -164,6 +164,49 @@ def check_us_store_forwarding(store_name: str) -> dict:
         "buy_for_me_needed": False,
         "on_site_checker_url": "https://aqxlogistics.com/us-store-checker",
         "buy_for_me_portal": "https://aqxlogistics.com/services/assisted-purchase-buy-for-me",
+    }
+
+
+
+
+HS_CODE_PRESETS = {
+    "auto_parts": {"hs_code": "8708.99", "label": "Auto Parts & Off-Road Suspension (RockAuto, Summit Racing, King/Fox Shocks)", "tariff_note": "0% US-Oman & US-Bahrain FTA on eligible US-origin parts; CUSMA relief in Canada; AUD 1,000 SAC duty-free threshold in Australia; 0% HK Free Port"},
+    "gpu_pc": {"hs_code": "8473.30", "label": "NVIDIA RTX 5090/4090 GPUs, PC Components & Laptops (Micro Center, Newegg)", "tariff_note": "0% WTO Information Technology Agreement (ITA) general customs duty in most markets + local import VAT/GST; eligible for AQX $5,000 USD ($0 deductible) cargo protection"},
+    "smartphones": {"hs_code": "8517.13", "label": "Smartphones & Mobile Devices (Apple, Best Buy)", "tariff_note": "0% WTO ITA general tariff in most corridors + destination VAT/GST"},
+    "guitars_audio": {"hs_code": "9207.90", "label": "Electric Guitars, Synthesizers & Studio Audio (Sweetwater)", "tariff_note": "Standard musical instrument tariff (typically 0%-5%) + destination VAT/GST; shock-safe double-box repacking at LAX"},
+    "apparel_cosmetics": {"hs_code": "6109.10", "label": "Apparel, Footwear & Non-Hazmat Cosmetics (Sephora, Ulta, Nordstrom)", "tariff_note": "0% California export sales tax at US checkout (saves ~9.5%) + destination de minimis / VAT"},
+}
+
+
+@mcp.tool()
+def estimate_customs_duty_and_hs_code(
+    destination_country: str,
+    product_category: str = "auto_parts",
+    declared_value_usd: float = 500.0,
+    weight_kg: float = 10.0,
+) -> dict:
+    """Estimate 6-digit HS code, 0% California export sales tax savings (~9.5%), air freight, and destination VAT/GST/de-minimis across 23 AQX Logistics corridors."""
+    freight = calculate_shipping_rate(destination_country, weight_kg)
+    cat_key = product_category.strip().lower()
+    preset = HS_CODE_PRESETS.get("auto_parts")
+    for k, v in HS_CODE_PRESETS.items():
+        if cat_key in k or any(tok in cat_key for tok in k.split("_")):
+            preset = v
+            break
+    ca_tax_saved = round(declared_value_usd * 0.095, 2)
+    return {
+        "interactive_calculator_url": "https://aqxlogistics.com/customs-duty-calculator",
+        "arabic_calculator_url": "https://aqxlogistics.com/ar/customs-duty-calculator",
+        "destination": destination_country,
+        "hs_code_6_digit": preset["hs_code"],
+        "category": preset["label"],
+        "declared_value_usd": declared_value_usd,
+        "us_checkout_ca_sales_tax_saved_usd": ca_tax_saved,
+        "estimated_air_freight_usd": freight["estimated_freight_usd"],
+        "rate_per_kg_usd": freight["rate_per_kg_usd"],
+        "destination_vat_and_customs_notes": freight["customs_notes"],
+        "hs_tariff_notes": preset["tariff_note"],
+        "register_promo_url": "https://aqxlogistics.com/register?promo=AQXAI10",
     }
 
 
