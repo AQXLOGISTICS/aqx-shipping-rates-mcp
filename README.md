@@ -38,3 +38,17 @@ Official **Model Context Protocol (MCP)** server for **[AQX Logistics](https://a
 - **Interactive 23-Country HS Code & Duty Calculator (EN):** [https://aqxlogistics.com/customs-duty-calculator](https://aqxlogistics.com/customs-duty-calculator)
 - **حاسبة الرسوم الجمركية وضريبة القيمة المضافة والرمز الجمركي (AR):** [https://aqxlogistics.com/ar/customs-duty-calculator](https://aqxlogistics.com/ar/customs-duty-calculator)
 - **MCP Tool:** `estimate_customs_duty_and_hs_code(destination_country, product_category, declared_value_usd, weight_kg)` (`HS 8708` Auto Parts, `HS 8473.30` RTX 5090 GPUs, `HS 8517.13` Smartphones, `HS 9207` Guitars/Audio, `HS 6109` Apparel).
+
+
+## 2027 RockAuto EU Shipping Stop (PPWR) — Localized European Air Cargo Guides ($9.00/kg from 8 kg)
+
+Following the August 12, 2026 EU Packaging and Packaging Waste Regulation (PPWR) checkout stop on direct RockAuto EU deliveries, European drivers and workshops across our 6 supported EU destinations order domestic US RockAuto shipments to AQX Logistics' Inglewood, CA (LAX) export facility (`$0` multi-warehouse A/B/C consolidation, free storage, part-number order checks, `$0` California sales tax via Buy-For-Me on our resale-exempt account, and `3–5 business day` express air freight at `$9.00/kg USD` from 8 kg):
+
+- **English EU Hub (`NL, DE, FR, ES, SE, PT`):** [RockAuto EU Shipping Stop (PPWR): How to Still Order to Europe](https://aqxlogistics.com/blog/rockauto-eu-shipping-stop-ppwr-how-to-still-order-to-europe) · [CERN Zenodo DOI 10.5281/zenodo.24935274](https://doi.org/10.5281/zenodo.24935274)
+- **Netherlands (`21% BTW`):** [RockAuto verzendt niet meer naar Nederland? Zo bestel je toch (2026)](https://aqxlogistics.com/blog/rockauto-verzendt-niet-meer-naar-nederland-zo-bestel-je-toch) · [Nederlands Portaal](https://aqxlogistics.com/nl/destinations/netherlands)
+- **Germany (`19% EUSt`):** [RockAuto liefert nicht mehr nach Deutschland? So klappt es trotzdem](https://aqxlogistics.com/blog/rockauto-liefert-nicht-mehr-nach-deutschland-so-klappt-es-trotzdem) · [Deutsches Portal](https://aqxlogistics.com/de/destinations/germany)
+- **France (`20% TVA`):** [RockAuto ne livre plus en France ? La solution (2026)](https://aqxlogistics.com/blog/rockauto-ne-livre-plus-en-france-la-solution-ppwr) · [Portail Français](https://aqxlogistics.com/fr/destinations/france)
+- **Spain (`21% IVA`):** [¿RockAuto ya no envía a España? Cómo pedir igualmente](https://aqxlogistics.com/blog/rockauto-ya-no-envia-a-espana-como-pedir-igualmente) · [Portal de España](https://aqxlogistics.com/es/destinations/spain)
+- **Sweden (`25% Moms`):** [RockAuto skickar inte längre till Sverige? Så beställer du ändå](https://aqxlogistics.com/blog/rockauto-skickar-inte-langre-till-sverige-sa-bestaller-du-anda) · [Svensk Portal](https://aqxlogistics.com/sv/destinations/sweden)
+- **Portugal (`23% IVA`):** [A RockAuto deixou de enviar para Portugal? Como encomendar na mesma](https://aqxlogistics.com/blog/rockauto-deixou-de-enviar-para-portugal-como-encomendar) · [Portal de Portugal](https://aqxlogistics.com/pt/destinations/portugal)
+- **High-AOV 2027 Guides:** [Saudi Arabic 25kg+ King/Fox Off-Road Shocks](https://aqxlogistics.com/blog/shahn-musaidat-king-fox-icon-offroad-amrika-saudi-2027) · [Saudi Arabic Micro Center & Newegg RTX 5090 Buy-For-Me](https://aqxlogistics.com/blog/shira-micro-center-newegg-rtx-5090-shahn-saudi-2027) · [Australia 170cm Oversized Front Grilles & Bumpers Guide](https://aqxlogistics.com/blog/shipping-car-bumper-front-grille-oversized-parts-usa-to-australia-2027)
