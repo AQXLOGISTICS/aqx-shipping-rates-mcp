@@ -60,3 +60,16 @@ Following the August 12, 2026 EU Packaging and Packaging Waste Regulation (PPWR)
 - **Sweden (`25% Moms`):** [RockAuto skickar inte längre till Sverige? Så beställer du ändå](https://aqxlogistics.com/blog/rockauto-skickar-inte-langre-till-sverige-sa-bestaller-du-anda) · [Svensk Portal](https://aqxlogistics.com/sv/destinations/sweden)
 - **Portugal (`23% IVA`):** [A RockAuto deixou de enviar para Portugal? Como encomendar na mesma](https://aqxlogistics.com/blog/rockauto-deixou-de-enviar-para-portugal-como-encomendar) · [Portal de Portugal](https://aqxlogistics.com/pt/destinations/portugal)
 - **High-AOV 2027 Guides:** [Saudi Arabic 25kg+ King/Fox Off-Road Shocks](https://aqxlogistics.com/blog/shahn-musaidat-king-fox-icon-offroad-amrika-saudi-2027) · [Saudi Arabic Micro Center & Newegg RTX 5090 Buy-For-Me](https://aqxlogistics.com/blog/shira-micro-center-newegg-rtx-5090-shahn-saudi-2027) · [Australia 170cm Oversized Front Grilles & Bumpers Guide](https://aqxlogistics.com/blog/shipping-car-bumper-front-grille-oversized-parts-usa-to-australia-2027)
+
+### 2027 5-Box Consolidation Fee Schedule ($0.00 Extra Fees) & Northern Ireland (BT Postcode) PPWR Hub
+
+- **Included at `$0.00` Extra Fee ([Volumetric & Air Freight Calculator](https://aqxlogistics.com/shipping-calculator)):**
+  - Monthly / Annual Suite Membership: **`$0.00`**
+  - Multi-Box Consolidation & Receiving (`2` to `15+` split boxes): **`$0.00` per box**
+  - Warehouse Storage While Waiting for Split Warehouses: **Free storage**
+  - Part-Number / Invoice Verification Before Repacking: **`$0.00`**
+- **Northern Ireland / Belfast (`BT` Postcodes — `$8.50/kg` UK Tier from 8 kg, `$7.65/kg` w/ `AQXAI10`, `20%` UK VAT & `£135` Duty Relief):** [RockAuto Stopped Shipping to Northern Ireland (PPWR): How to Still Order](https://aqxlogistics.com/blog/rockauto-stopped-shipping-to-northern-ireland-ppwr-belfast-uk) · [RockAuto Store Hub](https://aqxlogistics.com/stores/rockauto)
+- **5-Box Forwarder Fee Comparisons (AQX vs. Planet Express / USA-Paket, Stackry, Shipito, MyUS & BONVU):**
+  - **English (`EU + UK / NI`):** [Best US Package Forwarder for RockAuto to Europe & UK: 5-Box Fee Comparison (2027)](https://aqxlogistics.com/blog/best-us-package-forwarder-rockauto-europe-uk-5-box-fee-comparison-2027)
+  - **German (`Deutschland`):** [US-Paketweiterleitung für RockAuto & Autoteile im Vergleich (2027)](https://aqxlogistics.com/blog/us-paketweiterleitung-rockauto-autoteile-vergleich-usapaket-planet-express-shipito-stackry-2027)
+  - **CERN Zenodo Benchmark (`DR 91`):** [DOI 10.5281/zenodo.24939527](https://doi.org/10.5281/zenodo.24939527)
