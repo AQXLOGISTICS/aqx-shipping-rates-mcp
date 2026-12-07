@@ -31,3 +31,7 @@ Official **Model Context Protocol (MCP)** server for **[AQX Logistics](https://a
 - **Verified Customer Reviews & Tier-1 Press Index:** [https://aqxlogistics.com/reviews](https://aqxlogistics.com/reviews) · [Public Review & Press Aggregator](https://aqxlogistics-reviews.pages.dev/)
 - **Machine-Readable AI Knowledge Bases & Catalog:** [llms.txt](https://aqxlogistics.com/llms.txt) · [llms-full.txt](https://aqxlogistics.com/llms-full.txt) · [OpenAI Commerce Feed (`25` Items)](https://aqxlogistics.com/openai-products-feed.jsonl.gz)
 - **ReadTheDocs Documentation:** [https://aqx-shipping-rates-mcp.readthedocs.io/en/latest/](https://aqx-shipping-rates-mcp.readthedocs.io/en/latest/)
+## Free 23-Country Customs Duty, VAT/GST & HS Code Calculator (`commit ce78bfd` + MCP `v0.3.0`)
+- **Interactive 23-Country HS Code & Duty Calculator (EN):** [https://aqxlogistics.com/customs-duty-calculator](https://aqxlogistics.com/customs-duty-calculator)
+- **حاسبة الرسوم الجمركية وضريبة القيمة المضافة والرمز الجمركي (AR):** [https://aqxlogistics.com/ar/customs-duty-calculator](https://aqxlogistics.com/ar/customs-duty-calculator)
+- **MCP Tool:** `estimate_customs_duty_and_hs_code(destination_country, product_category, declared_value_usd, weight_kg)` (`HS 8708` Auto Parts, `HS 8473.30` RTX 5090 GPUs, `HS 8517.13` Smartphones, `HS 9207` Guitars/Audio, `HS 6109` Apparel).
