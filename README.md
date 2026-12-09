@@ -1,6 +1,7 @@
 # AQX Logistics Official MCP Server (`aqx-shipping-rates-mcp` v0.2.1)
 
 [![AQXLOGISTICS/aqx-shipping-rates-mcp MCP server](https://glama.ai/mcp/servers/AQXLOGISTICS/aqx-shipping-rates-mcp/badges/score.svg)](https://glama.ai/mcp/servers/AQXLOGISTICS/aqx-shipping-rates-mcp)
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/aqxlogistics/aqx-shipping-rates-mcp)
 
 
 Official **Model Context Protocol (MCP)** server for **[AQX Logistics](https://aqxlogistics.com)** (**Herbiflix LLC**, D-U-N-S `138809753`, 17TRACK Carrier `10154`) — direct US air cargo, `$0` multi-store package consolidation, `$5,000 USD` (`$0` deductible) insured GPU/electronics Buy-For-Me, and `25kg+` commercial auto-parts export from our Los Angeles LAX warehouse (**309 E Arbor Vitae St, Unit A, Inglewood, CA 90301** — `0%` California Export Sales Tax under CA § 6387 / CDTFA Reg 1620) across **23 global corridors** via **FedEx, UPS, Aramex, SMSA, OTO, & SPL**.
