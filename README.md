@@ -116,3 +116,12 @@ Following the August 12, 2026 EU Packaging and Packaging Waste Regulation (PPWR)
 
 
 <!-- mcp-name: io.github.AQXLOGISTICS/aqx-shipping-rates-mcp -->
+
+## Quick Install (PyPI & CLI)
+
+```bash
+pip install aqx-shipping-rates-mcp
+# Or run directly with uvx:
+uvx aqx-shipping-rates-mcp corridors
+aqx-rates quote --country DE --weight 10
+```
