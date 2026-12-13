@@ -2,13 +2,23 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.AQXLOGISTICS/aqx-shipping-rates-mcp",
   "title": "AQX Logistics: US-to-23-Country Air Freight & Package Forwarding",
-  "description": "2027 LAX air cargo rates ($8.50/kg UK/GCC/HK, $9/kg EU, $10.50/kg CA), duty & 17TRACK tracking.",
-  "version": "1.1.0",
+  "description": "Live US air-freight quotes across 23 countries, multi-box consolidation & 17TRACK #10154 tracking.",
+  "version": "1.1.1",
   "websiteUrl": "https://aqxlogistics.com/developers",
   "repository": {
     "url": "https://github.com/AQXLOGISTICS/aqx-shipping-rates-mcp",
     "source": "github"
   },
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "aqx-shipping-rates-mcp",
+      "version": "1.1.1",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
