@@ -5,3 +5,4 @@ repo_url: https://github.com/AQXLOGISTICS/aqx-shipping-rates-mcp
 nav:
   - Overview & Quick Start: index.md
   - 15 Corridor Rates & Customs Reference: corridors.md
+  - 8-25kg Multi-Box Benchmark: multi-box-consolidation-benchmark.md
