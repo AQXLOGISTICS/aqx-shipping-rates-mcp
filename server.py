@@ -210,5 +210,35 @@ def estimate_customs_duty_and_hs_code(
     }
 
 
+
+
+def cli_main() -> None:
+    """Official AQX Logistics CLI (`aqx-rates`) for instant 23-country air freight quotes & tracking."""
+    import argparse
+    import json as _json
+
+    parser = argparse.ArgumentParser(prog="aqx-rates", description="AQX Logistics 23-Country LAX Air Freight & Tracking CLI")
+    sub = parser.add_subparsers(dest="cmd")
+
+    sub.add_parser("corridors", help="List all 23 active US export air-freight corridors & rates")
+
+    qp = sub.add_parser("quote", help="Calculate exact consolidated or express air freight from LAX")
+    qp.add_argument("--country", "-c", required=True, help="Destination country name or ISO code (e.g. 'United Kingdom', 'SA', 'DE', 'CA')")
+    qp.add_argument("--weight", "-w", type=float, required=True, help="Actual scale weight in kg")
+
+    tp = sub.add_parser("track", help="Track an AQX shipment (HF-XXXXXXXX)")
+    tp.add_argument("tracking_number", help="Shipment tracking ID")
+
+    args = parser.parse_args()
+    if args.cmd == "corridors":
+        print(_json.dumps(list_corridor_rates(), indent=2))
+    elif args.cmd == "quote":
+        print(_json.dumps(calculate_shipping_rate(destination_country=args.country, actual_weight_kg=args.weight), indent=2))
+    elif args.cmd == "track":
+        print(_json.dumps(track_aqx_shipment(args.tracking_number), indent=2))
+    else:
+        mcp.run()
+
+
 if __name__ == "__main__":
-    mcp.run()
+    cli_main()
