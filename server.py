@@ -55,7 +55,7 @@ US_STORE_POLICIES = {
 }
 
 
-@mcp.tool()
+@mcp.tool(annotations={"readOnlyHint": True, "destructiveHint": False, "idempotentHint": True, "openWorldHint": True})
 def list_corridor_rates() -> dict:
     """List all 23 AQX Logistics 2027 checkout-exact shipping corridors, per-kg rates, transit times, and official destination hub URLs."""
     return {
@@ -72,7 +72,7 @@ def list_corridor_rates() -> dict:
     }
 
 
-@mcp.tool()
+@mcp.tool(annotations={"readOnlyHint": True, "destructiveHint": False, "idempotentHint": True, "openWorldHint": True})
 def calculate_shipping_rate(
     destination_country: str,
     actual_weight_kg: float,
@@ -125,7 +125,7 @@ def calculate_shipping_rate(
     }
 
 
-@mcp.tool()
+@mcp.tool(annotations={"readOnlyHint": True, "destructiveHint": False, "idempotentHint": True, "openWorldHint": True})
 def track_aqx_shipment(tracking_number: str) -> dict:
     """Track an AQX Logistics shipment (format HF-########) using the live public tracking API."""
     tn = tracking_number.strip().upper()
@@ -139,7 +139,7 @@ def track_aqx_shipment(tracking_number: str) -> dict:
     }
 
 
-@mcp.tool()
+@mcp.tool(annotations={"readOnlyHint": True, "destructiveHint": False, "idempotentHint": True, "openWorldHint": True})
 def check_us_store_forwarding(store_name: str) -> dict:
     """Check whether a major US retailer accepts international cards and ships to freight forwarders, or requires AQX Buy For Me concierge."""
     q = store_name.strip().lower()
@@ -178,7 +178,7 @@ HS_CODE_PRESETS = {
 }
 
 
-@mcp.tool()
+@mcp.tool(annotations={"readOnlyHint": True, "destructiveHint": False, "idempotentHint": True, "openWorldHint": True})
 def estimate_customs_duty_and_hs_code(
     destination_country: str,
     product_category: str = "auto_parts",
