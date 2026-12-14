@@ -17,3 +17,10 @@ Live commercial air-freight totals from **AQX Logistics (Herbiflix LLC — 309 E
 - **Official Python SDK & CLI (PyPI):** [pypi.org/project/aqxlogistics](https://pypi.org/project/aqxlogistics/) · [pypi.org/project/aqx-shipping-rates-mcp](https://pypi.org/project/aqx-shipping-rates-mcp/)
 - **Official Go SDK (Google `pkg.go.dev`):** [pkg.go.dev/github.com/AQXLOGISTICS/aqxlogistics-go](https://pkg.go.dev/github.com/AQXLOGISTICS/aqxlogistics-go)
 - **Corporate & Trust Verification:** `Herbiflix LLC` · `D-U-N-S #138809753` · `NH SOS #1034712` · `CA CDTFA #217100896` · **17TRACK Official Carrier `#10154`** · **`100/100`** on `is-agentic.com/scan/aqxlogistics.com` · [aqxlogistics.com/reviews](https://aqxlogistics.com/reviews) · [aqxlogistics.com/insurance](https://aqxlogistics.com/insurance)
+
+---
+
+## UK `$0` 4–5 Box Consolidation Matrix (AQX vs LNPcargo, Viabox, Ship7 & FishisFast) & Canada Heavy `20–125 kg` Air Cargo vs LTL
+
+- **United Kingdom (`$0` Consolidation for 4–5 Boxes, `$8.50/kg` at `8.0+ kg`):** [Best US Package Forwarder to UK (2027) — AQX vs LNPcargo, Viabox, Ship7, Stackry & MyUS](https://aqxlogistics.com/blog/best-us-package-forwarder-to-uk-reddit-comparison-2026) · `10 kg = $85`, `15 kg = $127.50`, `20 kg = $170`, `25 kg = $212.50` USD (`$0` inbound, `$0` consolidation, physical void-space repacking included, 30 days free storage, UK & Northern Ireland `BT` postcodes).
+- **Canada Heavy 5-Box Consolidation (`20–25 kg` Total & `100–125 kg` Commercial Air Cargo):** [Best US Package Forwarder to Canada for 5 Heavy Boxes (`20–25 kg` & `100–125 kg`)](https://aqxlogistics.com/blog/rockauto-shipping-to-canada-5-box-consolidation-fee-comparison-shippsy-crossborderpickups-stackry-2027) · `20 kg = $210`, `23 kg = $241.50`, `25 kg = $262.50` USD (`$10.50/kg` standard); heavy `50–125 kg` B2B air cargo from **`$8.50/kg`** (`100 kg` from `~$850`, `125 kg` from `~$1,062.50` USD, 2–4 business days LAX air cargo via FedEx & UPS — zero LTL dock/liftgate delays vs Stackry, MyUS, Shipito, Warp, XPO & Old Dominion).
