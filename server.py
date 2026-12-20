@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Official AQX Logistics MCP Server (v0.3.0) — 2027 23-Corridor Checkout-Exact Air Freight Rates, Volumetric Calculator, Store Checker & Tracking."""
+"""Official AQX Logistics MCP Server (v1.1.5) — 2027 23-Corridor Checkout-Exact Air Freight Rates, Volumetric Calculator, Store Checker & Tracking."""
 
 import requests
 from mcp.server.fastmcp import FastMCP
@@ -7,7 +7,7 @@ from mcp.server.fastmcp import FastMCP
 mcp = FastMCP("aqx-logistics")
 
 CORRIDORS = {
-    "saudi arabia": {"rate_consolidated": 8.50, "rate_express": 15.50, "vat": "15% ZATCA VAT + 5% GCC duty (>1,000 SAR); $0 airspace surcharge at 25+ kg", "transit": "2-4 business days", "hub": "https://aqxlogistics.com/destinations/saudi-arabia"},
+    "saudi arabia": {"rate_consolidated": 8.50, "rate_express": 15.50, "vat": "15% ZATCA VAT + 5% GCC duty (>1,000 SAR); 1.00 USD = 3.82 SAR DDP; $0 airspace surcharge at 25+ kg", "transit": "5-8 business days", "hub": "https://aqxlogistics.com/destinations/saudi-arabia"},
     "united arab emirates": {"rate_consolidated": 8.50, "rate_express": 15.50, "vat": "5% UAE VAT + 5% duty (>300 AED)", "transit": "2-4 business days", "hub": "https://aqxlogistics.com/destinations/united-arab-emirates"},
     "kuwait": {"rate_consolidated": 8.50, "rate_express": 15.50, "vat": "0% VAT + 5% GCC duty", "transit": "2-4 business days", "hub": "https://aqxlogistics.com/destinations/kuwait"},
     "qatar": {"rate_consolidated": 8.50, "rate_express": 15.50, "vat": "0% VAT + 5% GCC duty (Al-Nadeeb)", "transit": "2-4 business days", "hub": "https://aqxlogistics.com/destinations/qatar"},
@@ -36,7 +36,7 @@ US_STORE_POLICIES = {
     "rockauto": {"accepts_intl_cards": "Yes", "ships_to_forwarder": "Yes", "buy_for_me_needed": False, "notes": "Consolidate split Warehouse A/B/C boxes into one shipment for $0 at AQX LAX Hub (https://aqxlogistics.com/stores/rockauto)."},
     "micro center": {"accepts_intl_cards": "No (US billing / in-store blocks)", "ships_to_forwarder": "No (blocks forwarders)", "buy_for_me_needed": True, "notes": "Use AQX Buy For Me for NVIDIA RTX 5090 / 4090 GPUs & PC builds with up to $5,000 USD $0-deductible cargo protection to Saudi Arabia, UAE & Kuwait (unlike Ship7 which restricts RTX 4000/5000 GPUs to KSA)."},
     "newegg": {"accepts_intl_cards": "Strict (cancels non-US billing on GPUs)", "ships_to_forwarder": "Strict", "buy_for_me_needed": True, "notes": "Use AQX Buy For Me for RTX 5090 / 5080 GPUs; insured up to $5,000 USD ($0 deductible) to Saudi Arabia, UAE, Kuwait, UK, EU & APAC."},
-    "king shocks": {"accepts_intl_cards": "Selective", "ships_to_forwarder": "Yes", "buy_for_me_needed": False, "notes": "Heavy 25kg+ coilover/bypass shock pallets & crates ship via AQX Commercial Air Freight from LAX ($0 airspace surcharge at 25+ kg: https://aqxlogistics.com/blog/gcc-offroad-raptor-king-fox-shocks-whipple-shipping-2027)."},
+    "king shocks": {"accepts_intl_cards": "Selective", "ships_to_forwarder": "Yes", "buy_for_me_needed": False, "notes": "Heavy 25kg+ coilover/off-road shock pallets & crates ship via AQX Commercial Air Freight from LAX ($0 airspace surcharge at 25+ kg: https://aqxlogistics.com/blog/gcc-offroad-raptor-king-fox-shocks-whipple-shipping-2027)."},
     "fox shocks": {"accepts_intl_cards": "Selective", "ships_to_forwarder": "Yes", "buy_for_me_needed": False, "notes": "25kg+ Raptor/TRX/LC300 suspension kits consolidated & palletized at LAX ($8.50/kg GCC/UK/HK)."},
     "whipple superchargers": {"accepts_intl_cards": "Selective", "ships_to_forwarder": "Yes", "buy_for_me_needed": False, "notes": "Heavy supercharger kits shipped via AQX 25kg+ commercial air cargo from LAX with $5,000 USD cargo protection."},
     "amazon": {"accepts_intl_cards": "Yes", "ships_to_forwarder": "Yes", "buy_for_me_needed": False, "notes": "Ships cleanly to AQX LAX export address; consolidate multi-box orders free for 30 days."},
@@ -212,6 +212,47 @@ def estimate_customs_duty_and_hs_code(
 
 
 
+
+@mcp.tool(annotations={"title": "Search AQX Store & Auto Garage Catalog", "readOnlyHint": True, "destructiveHint": False, "idempotentHint": True, "openWorldHint": False})
+def search_aqx_store(
+    query: str = "",
+    segment: str = "ALL",
+    limit: int = 12,
+) -> dict:
+    """Search curated, verified-dimension US retail products on AQX Store (https://aqxlogistics.com/shop) and OEM auto parts on AQX Auto Garage (https://aqxlogistics.com/shop/garage) dispatched via AQX Express ($0/year membership, 0% CA export tax under CA CDTFA Reg 1620(a)(3)(C), 1.00 USD = 3.82 SAR KSA DDP)."""
+    seg = (segment or "ALL").strip().upper()
+    if seg not in ("ALL", "US_RETAIL", "OEM_PARTS"):
+        seg = "ALL"
+    lim = max(1, min(52, int(limit)))
+    r = requests.post(
+        "https://aqxlogistics.com/api/mcp",
+        json={
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "tools/call",
+            "params": {
+                "name": "search_aqx_store",
+                "arguments": {"query": query.strip(), "segment": seg, "limit": lim},
+            },
+        },
+        headers={"Content-Type": "application/json", "Accept": "application/json"},
+        timeout=15,
+    )
+    r.raise_for_status()
+    payload = r.json()
+    res = payload.get("result", {})
+    if "structuredContent" in res:
+        return res["structuredContent"]
+    content_blocks = res.get("content", [])
+    if content_blocks and isinstance(content_blocks[0], dict) and "text" in content_blocks[0]:
+        try:
+            import json as _j
+            return _j.loads(content_blocks[0]["text"])
+        except Exception:
+            return {"raw": content_blocks[0]["text"]}
+    return payload
+
+
 def cli_main() -> None:
     """Official AQX Logistics CLI (`aqx-rates`) for instant 23-country air freight quotes & tracking."""
     import argparse
@@ -229,6 +270,11 @@ def cli_main() -> None:
     tp = sub.add_parser("track", help="Track an AQX shipment (HF-XXXXXXXX)")
     tp.add_argument("tracking_number", help="Shipment tracking ID")
 
+    sp = sub.add_parser("store", help="Search AQX Store (/shop) & Auto Garage (/shop/garage) catalog")
+    sp.add_argument("--query", "-q", default="", help="Keyword, brand, or OEM part number (e.g. ACDelco, Stanley, CeraVe)")
+    sp.add_argument("--segment", "-s", default="ALL", choices=["ALL", "US_RETAIL", "OEM_PARTS"], help="Catalog segment")
+    sp.add_argument("--limit", "-l", type=int, default=12, help="Max results (1-52)")
+
     args = parser.parse_args()
     if args.cmd == "corridors":
         print(_json.dumps(list_corridor_rates(), indent=2))
@@ -236,6 +282,8 @@ def cli_main() -> None:
         print(_json.dumps(calculate_shipping_rate(destination_country=args.country, actual_weight_kg=args.weight), indent=2))
     elif args.cmd == "track":
         print(_json.dumps(track_aqx_shipment(args.tracking_number), indent=2))
+    elif args.cmd == "store":
+        print(_json.dumps(search_aqx_store(query=args.query, segment=args.segment, limit=args.limit), indent=2))
     else:
         mcp.run()
 
