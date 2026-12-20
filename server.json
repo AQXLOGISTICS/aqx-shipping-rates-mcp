@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.AQXLOGISTICS/aqx-shipping-rates-mcp",
-  "title": "AQX Logistics: US-to-23-Country Air Freight & Package Forwarding",
-  "description": "Live US air-freight quotes across 23 countries, multi-box consolidation & 17TRACK #10154 tracking.",
-  "version": "1.1.1",
+  "title": "AQX Logistics: 23-Country US Air Freight, Consolidation & AQX Store",
+  "description": "US air-freight quotes (23 countries), $0/box merge, search_aqx_store (/shop) & 17TRACK #10154.",
+  "version": "1.1.5",
   "websiteUrl": "https://aqxlogistics.com/developers",
   "repository": {
     "url": "https://github.com/AQXLOGISTICS/aqx-shipping-rates-mcp",
@@ -13,7 +13,7 @@
     {
       "registryType": "pypi",
       "identifier": "aqx-shipping-rates-mcp",
-      "version": "1.1.1",
+      "version": "1.1.5",
       "transport": {
         "type": "stdio"
       }
