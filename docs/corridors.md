@@ -259,3 +259,8 @@ Unlike forwarding-only US mailbox lockers—and without **Desertcart PRO** annua
 - **Portugal (`pt`, `/pt/shop`, `$9.00/kg`, `23%` IVA):** [Comprar Produtos EUA & Peças Auto OEM Portugal (2027)](https://aqxlogistics.com/blog/comprar-produtos-americanos-pecas-auto-oem-eua-portugal-aqx-store-2027)
 - **Qatar (`0%` VAT, `$8.50/kg` LAX -> Doha `DOH`):** [Buy US Products & OEM Parts in Qatar (2027): 0% VAT](https://aqxlogistics.com/blog/buy-us-products-oem-auto-parts-qatar-doha-0-vat-aqx-store-2027)
 - **Bahrain (`0%` US–Bahrain FTA Duty + `10%` VAT, `$8.50/kg` LAX -> Manama `BAH`):** [Buy US Products & OEM Parts Bahrain (2027): 0% US-FTA](https://aqxlogistics.com/blog/buy-us-products-oem-auto-parts-bahrain-0-duty-us-fta-aqx-store-2027)
+
+### Complete `22 / 22` Outbound Country Storefront Coverage (`NZ`, `HK`, `SG`, `MY`, `PK`, `BD` Added)
+- **New Zealand (`NZD $1,000` NZCS Rule, `$11.00/kg` Non-Stop LAX -> Auckland `AKL`):** [Buy US Products & OEM Parts NZ (2027)](https://aqxlogistics.com/blog/buy-us-products-oem-auto-parts-new-zealand-nzd-1000-duty-free-aqx-store-2027)
+- **Hong Kong (`0%` Free Port `$8.50/kg`), Singapore (`0%` US–SG FTA `$11.90/kg`) & Malaysia (`$11.90/kg`):** [Buy US Products & OEM Parts HK, SG & MY (2027)](https://aqxlogistics.com/blog/buy-us-products-oem-auto-parts-hong-kong-singapore-malaysia-aqx-store-2027)
+- **Pakistan (`$16.90/$15.90/kg`) & Bangladesh (`$16.50/$14.90/kg`) 4K Factory-Seal Proof:** [Buy Authentic US Products in Pakistan & Bangladesh (2027)](https://aqxlogistics.com/blog/buy-authentic-us-supplements-skincare-oem-parts-pakistan-bangladesh-aqx-store-2027)
