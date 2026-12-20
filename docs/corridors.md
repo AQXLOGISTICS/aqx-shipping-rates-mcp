@@ -253,3 +253,9 @@ Unlike forwarding-only US mailbox lockers—and without **Desertcart PRO** annua
 - **Open 29-SKU & 22-Country Benchmark Dataset (`CC-BY-4.0`):** [huggingface.co/datasets/aqxlogistics/us-direct-shopping-oem-auto-parts-22-countries-2027](https://huggingface.co/datasets/aqxlogistics/us-direct-shopping-oem-auto-parts-22-countries-2027)
 - **Oman (`0%` US–Oman FTA Duty + `$8.50/kg` · 1-Step Guest Checkout):** [English Oman Guide](https://aqxlogistics.com/blog/shipping-from-usa-to-oman-muscat-0-duty-us-fta-aqx-store-2027) · [الدليل العُماني بالعربية](https://aqxlogistics.com/blog/shipping-from-usa-to-oman-package-forwarding-guide)
 - **Netherlands (`/nl/shop`, `$9.00/kg`) & France (`/fr/shop`, `$9.00/kg`):** [Nederland AQX Store Gids](https://aqxlogistics.com/blog/amerikaanse-producten-oem-auto-onderdelen-kopen-nederland-aqx-store-2027) · [France AQX Store Guide](https://aqxlogistics.com/blog/acheter-produits-americains-pieces-auto-oem-usa-france-aqx-store-2027)
+
+### Complete `6 / 6` EU & `6 / 6` GCC Storefront Receipt Benchmarks (`SE`, `PT`, `QA`, `BH` Added)
+- **Sweden (`sv`, `/sv/shop`, `$9.00/kg`, `25%` Moms):** [Köpa US-Produkter & OEM Bildelar Sverige (2027)](https://aqxlogistics.com/blog/kopa-amerikanska-produkter-oem-bildelar-usa-sverige-aqx-store-2027)
+- **Portugal (`pt`, `/pt/shop`, `$9.00/kg`, `23%` IVA):** [Comprar Produtos EUA & Peças Auto OEM Portugal (2027)](https://aqxlogistics.com/blog/comprar-produtos-americanos-pecas-auto-oem-eua-portugal-aqx-store-2027)
+- **Qatar (`0%` VAT, `$8.50/kg` LAX -> Doha `DOH`):** [Buy US Products & OEM Parts in Qatar (2027): 0% VAT](https://aqxlogistics.com/blog/buy-us-products-oem-auto-parts-qatar-doha-0-vat-aqx-store-2027)
+- **Bahrain (`0%` US–Bahrain FTA Duty + `10%` VAT, `$8.50/kg` LAX -> Manama `BAH`):** [Buy US Products & OEM Parts Bahrain (2027): 0% US-FTA](https://aqxlogistics.com/blog/buy-us-products-oem-auto-parts-bahrain-0-duty-us-fta-aqx-store-2027)
