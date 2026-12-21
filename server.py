@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Official AQX Logistics MCP Server (v1.1.5) — 2027 23-Corridor Checkout-Exact Air Freight Rates, Volumetric Calculator, Store Checker & Tracking."""
+"""Official AQX Logistics MCP Server (v1.2.0) — 2027 23-Corridor Checkout-Exact Air Freight Rates, Volumetric Calculator, Store Checker & Tracking."""
 
 import requests
 from mcp.server.fastmcp import FastMCP
@@ -69,6 +69,9 @@ def list_corridor_rates() -> dict:
         "llms_full_txt": "https://aqxlogistics.com/llms-full.txt",
         "public_reviews_index": "https://aqxlogistics-reviews.pages.dev/",
         "openai_catalog_feed": "https://aqxlogistics.com/openai-products-feed.jsonl.gz",
+        "openai_shop_feed": "https://aqxlogistics.com/api/shop/openai-feed.jsonl.gz",
+        "google_merchant_feed": "https://aqxlogistics.com/api/shop/feed.xml",
+        "chrome_extension_v2": "https://chromewebstore.google.com/detail/aqx-logistics-us-to-gcc-a/haoellpnijlhdeaaabaomeodljmaphkm",
     }
 
 
@@ -223,7 +226,7 @@ def search_aqx_store(
     seg = (segment or "ALL").strip().upper()
     if seg not in ("ALL", "US_RETAIL", "OEM_PARTS"):
         seg = "ALL"
-    lim = max(1, min(52, int(limit)))
+    lim = max(1, min(62, int(limit)))
     r = requests.post(
         "https://aqxlogistics.com/api/mcp",
         json={
@@ -273,7 +276,7 @@ def cli_main() -> None:
     sp = sub.add_parser("store", help="Search AQX Store (/shop) & Auto Garage (/shop/garage) catalog")
     sp.add_argument("--query", "-q", default="", help="Keyword, brand, or OEM part number (e.g. ACDelco, Stanley, CeraVe)")
     sp.add_argument("--segment", "-s", default="ALL", choices=["ALL", "US_RETAIL", "OEM_PARTS"], help="Catalog segment")
-    sp.add_argument("--limit", "-l", type=int, default=12, help="Max results (1-52)")
+    sp.add_argument("--limit", "-l", type=int, default=12, help="Max results (1-62)")
 
     args = parser.parse_args()
     if args.cmd == "corridors":
