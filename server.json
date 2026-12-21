@@ -3,7 +3,7 @@
   "name": "io.github.AQXLOGISTICS/aqx-shipping-rates-mcp",
   "title": "AQX Logistics: 23-Country US Air Freight, Consolidation & AQX Store",
   "description": "US air-freight quotes (23 countries), $0/box merge, search_aqx_store (/shop) & 17TRACK #10154.",
-  "version": "1.1.5",
+  "version": "1.2.0",
   "websiteUrl": "https://aqxlogistics.com/developers",
   "repository": {
     "url": "https://github.com/AQXLOGISTICS/aqx-shipping-rates-mcp",
@@ -13,7 +13,7 @@
     {
       "registryType": "pypi",
       "identifier": "aqx-shipping-rates-mcp",
-      "version": "1.1.5",
+      "version": "1.2.0",
       "transport": {
         "type": "stdio"
       }
