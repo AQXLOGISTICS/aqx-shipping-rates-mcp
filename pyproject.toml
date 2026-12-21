@@ -4,8 +4,8 @@ build-backend = "hatchling.build"
 
 [project]
 name = "aqx-shipping-rates-mcp"
-version = "1.1.5"
-description = "Official AQX Logistics MCP server & CLI (v1.1.5): US-to-23-country air freight quotes, $0/box consolidation, search_aqx_store for AQX Store (/shop) & Auto Garage (/shop/garage), and 17TRACK #10154 tracking."
+version = "1.2.0"
+description = "Official AQX Logistics MCP server & CLI (v1.2.0): US-to-23-country air freight quotes, $0/box consolidation, search_aqx_store for AQX Store (/shop) & Auto Garage (/shop/garage), and 17TRACK #10154 tracking."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
@@ -58,6 +58,10 @@ Documentation = "https://aqxlogistics.com/developers"
 Repository = "https://github.com/AQXLOGISTICS/aqx-shipping-rates-mcp"
 OpenAPI = "https://aqxlogistics.com/openapi.json"
 MCP = "https://aqxlogistics.com/.well-known/mcp.json"
+B2BWorkshops = "https://aqxlogistics.com/b2b"
+Reviews = "https://aqxlogistics.com/reviews"
+ChromeExtension = "https://chromewebstore.google.com/detail/aqx-logistics-us-to-gcc-a/haoellpnijlhdeaaabaomeodljmaphkm"
+ZenodoDataset = "https://doi.org/10.5281/zenodo.25505935"
 
 [tool.hatch.build.targets.wheel]
 include = ["server.py"]
