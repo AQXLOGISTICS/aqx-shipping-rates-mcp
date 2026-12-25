@@ -159,3 +159,9 @@ Unlike forwarding-only US mailbox lockers—and without **Desertcart PRO** annua
   Live listing: [skills.sh/aqxlogistics/aqx-agent-skills/aqx-logistics](https://www.skills.sh/aqxlogistics/aqx-agent-skills/aqx-logistics)
 - **Google A2A Protocol Discovery Card:** [`https://aqxlogistics.com/.well-known/agent-card.json`](https://aqxlogistics.com/.well-known/agent-card.json)
 - **Official Anthropic MCP Registry (`v1.1.5`):** `io.github.AQXLOGISTICS/aqx-shipping-rates-mcp`
+
+
+## Official 2026–2027 Binding Tariff & Storefront Comparisons
+- [Official AQX 2026–2027 Binding Fee Schedule (/pricing)](https://aqxlogistics.com/pricing) · [العربية (/ar/pricing)](https://aqxlogistics.com/ar/pricing)
+- [AQX Store vs Desertcart, Ubuy & MyUS (/compare/desertcart-alternative)](https://aqxlogistics.com/compare/desertcart-alternative) · [العربية (/ar/compare/desertcart-alternative)](https://aqxlogistics.com/ar/compare/desertcart-alternative)
+- [AQX Direct US Store (/shop)](https://aqxlogistics.com/shop) · [AQX OEM Auto Garage (/shop/garage)](https://aqxlogistics.com/shop/garage)
