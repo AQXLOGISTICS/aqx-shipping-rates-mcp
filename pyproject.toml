@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "aqx-shipping-rates-mcp"
-version = "1.2.0"
+version = "1.2.1"
 description = "Official AQX Logistics MCP server & CLI (v1.2.0): US-to-23-country air freight quotes, $0/box consolidation, search_aqx_store for AQX Store (/shop) & Auto Garage (/shop/garage), and 17TRACK #10154 tracking."
 readme = "README.md"
 requires-python = ">=3.10"
@@ -50,6 +50,10 @@ aqx-rates = "server:cli_main"
 aqx-shipping-rates-mcp = "server:cli_main"
 
 [project.urls]
+Pricing = "https://aqxlogistics.com/pricing"
+DesertcartComparison = "https://aqxlogistics.com/compare/desertcart-alternative"
+Store = "https://aqxlogistics.com/shop"
+AutoGarage = "https://aqxlogistics.com/shop/garage"
 Homepage = "https://aqxlogistics.com"
 Store = "https://aqxlogistics.com/shop"
 AutoGarage = "https://aqxlogistics.com/shop/garage"
